@@ -14,4 +14,4 @@ Our wiki pages:
 * [Custom Mobs](https://github.com/Exortions/SkyBlock)
 * [Private Islands](https://github.com/Exortions/SkyBlock)
 
-Thanks for checking out our project! You can contact me at Exo#0001 on Discord.
+Thanks for checking out our project! You can contact me at Exo#6969 on Discord.
