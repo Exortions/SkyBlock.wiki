@@ -1,0 +1,1 @@
+Thanks for checking out our project! You can message me on discord at Exo#0001 :)
