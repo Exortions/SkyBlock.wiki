@@ -5,5 +5,5 @@ SkyBlock Remake Wiki Pages
 - [Stats](https://github.com/Exortions/SkyBlock/wiki/Stats)
 - [Slayer](https://github.com/Exortions/SkyBlock/wiki/Slayer)
 - [Collections](https://github.com/Exortions/SkyBlock/wiki/Collections)
-- [Custom Mobs](https://github.com/Exortions/SkyBlock/wiki/Custom_Mobs)
-- [Private Islands](https://github.com/Exortions/SkyBlock/Private_Islands)
+- [Custom Mobs](https://github.com/Exortions/SkyBlock/wiki/Custom-Mobs)
+- [Private Islands](https://github.com/Exortions/SkyBlock/Private-Islands)
