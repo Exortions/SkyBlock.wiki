@@ -1,3 +1,4 @@
+SkyBlock Remake Wiki Pages
 - [Commands](https://github.com/Exortions/SkyBlock)
 - [Skills](https://github.com/Exortions/SkyBlock)
 - [Stats](https://github.com/Exortions/SkyBlock)
