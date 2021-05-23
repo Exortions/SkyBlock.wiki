@@ -5,7 +5,7 @@ Welcome to the SkyBlock Remake wiki!
 Below is a link to the official wiki for Hypixel SkyBlock (Not *our* mode)
 * [Link](https://hypixel-skyblock.fandom.com/wiki/Hypixel_SkyBlock_Wiki)
 
-Our wiki pages:
+Our (The SkyBlock Remake's) wiki pages:
 - [Commands](https://github.com/Exortions/SkyBlock)
 - [Skills](https://github.com/Exortions/SkyBlock)
 - [Stats](https://github.com/Exortions/SkyBlock)
