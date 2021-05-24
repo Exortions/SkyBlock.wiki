@@ -16,5 +16,10 @@ There are currently 3 bosses in the Game,
  ## Abilities
   * **Combat Jump** - The Spider will often attempt to jump behind you
   * **Noxious** - Deals AOE damage every second, reducing your healing by 50% 
+# Sven Packmaster
+ ## Abilities
+  * **Agile** - The wolf is small and fast, making it harder to hit.
+  * **True Damage** - Ignores your defense. Very painful.	
+  * **Call the pups!** - At 50% health, it calls its deadly pack of pups.
 
 After you finish killing the boss, you must talk to maddox again to claim your exp! Each slayer has a max LVL of 9 and each LVL gives its own rewards! (Coming soon lol)
