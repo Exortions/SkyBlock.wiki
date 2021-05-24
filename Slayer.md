@@ -7,4 +7,14 @@ There are currently 3 bosses in the Game,
  2. Tarantula Broodfather (Only can be summoned with /spawncm)
  3. Sven Packmaster
 
+# Revenant Horror
+ ## Abilities
+  * **Life Drain** - Drains Health every few seconds
+  * **Pesilence** - Deals AOE damage every second, shredding armor by 25%
+  * **Enrage** - Gets real mad once in a while
+# Tarantula Broodfather
+ ## Abilities
+  * **Combat Jump** - The Spider will often attempt to jump behind you
+  * **Noxious** - Deals AOE damage every second, reducing your healing by 50% 
+
 After you finish killing the boss, you must talk to maddox again to claim your exp! Each slayer has a max LVL of 9 and each LVL gives its own rewards! (Coming soon lol)
