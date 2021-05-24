@@ -4,5 +4,7 @@ Each successful quest completion awards Slayer XP which increases the player's s
 
 There are currently 3 bosses in the Game,
  1. Revenant Horror
- 2. Tarantula Broodfather
+ 2. Tarantula Broodfather (Only can be summoned with /spawncm)
  3. Sven Packmaster
+
+After you finish killing the boss, you must talk to maddox again to claim your exp! Each slayer has a max LVL of 9 and each LVL gives its own rewards! (Coming soon lol)
