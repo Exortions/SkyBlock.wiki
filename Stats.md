@@ -27,4 +27,4 @@ The Black Cat Pet and Young Dragon Armor both have the ability to increase the S
 
 Crit Chance can be increased more than 100% but does not actually do anything unless using a bow with the Overload enchantment.
 
-*** When less than 100, it increases the chance for double drop. If 100–200, it is guaranteed to double drop, and increases the chance for triple drop, and so on. 
+When less than 100, it increases the chance for double drop. If 100–200, it is guaranteed to double drop, and increases the chance for triple drop, and so on. 
