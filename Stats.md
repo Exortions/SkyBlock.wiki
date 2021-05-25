@@ -22,9 +22,15 @@ Stats listed as not initially visible will require the player to have a stat val
 
 
 
-
 The Black Cat Pet and Young Dragon Armor both have the ability to increase the Speed cap. The Resistance General's perk also temporarily removes the speed cap while elected. Note that it appears that the speed cap can not exceed 500% with the popular mod SkyBlock Addons, as it only supports up to 500% speed. The SkyBlock Menu's profile will correctly display the speed.
 
 Crit Chance can be increased more than 100% but does not actually do anything unless using a bow with the Overload enchantment.
 
 When less than 100, it increases the chance for double drop. If 100–200, it is guaranteed to double drop, and increases the chance for triple drop, and so on. 
+
+
+| Stat        | Notes                                                                                                                            |
+|-------------|----------------------------------------------------------------------------------------------------------------------------------|
+| Mana        | Base value is 100, with base increased based on your Intelligence. A Mana Potion can boost it above its max value.               |
+| Absorption  | Same as vanilla Minecraft absorption; it adds extra heart to your Health that only last until damage is taken that uses them up. |
+| True Damage | Similar to Damage except it passes through Defense.                                                                              |
