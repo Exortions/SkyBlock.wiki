@@ -16,9 +16,9 @@ Stats listed as not initially visible will require the player to have a stat val
 | ♣ Pet Luck            | 0          | 50             | X                      | Increases pet drop chances and chances for higher rarity when crafting Pets.  | Pet Score, Global 10% magic find boost                                                | Yes                 |
 | ❂ True Defense        | 0          | 30             | X                      | Increases player's damage resistance but is not ignored by True Damage.       | Taming                                                                                | Yes                 |
 | ⫽ Ferocity            | 0          | 0              | X                      | Gives a chance for more hits.                                                 | Enchanting                                                                            | No                  |
-| ✹ Ability Damage      | 0          | 540            | X                      | Increases the chance for double drops when mining.***                         | X                                                                                     | Yes                 |
-| ☘ Mining Fortune      | 0          | 240            | X                      | Increases the chance for double drops while farming.***                       | Farming                                                                               | Yes                 |
-| ⸕ Mining Speed        | 0          | 200            | X                      | Increases the chance for double drops while chopping wood.***                 | Foraging                                                                              | Yes                 |
+| ✹ Ability Damage      | 0          | 540            | X                      | Increases the chance for double drops when mining.                         | X                                                                                     | Yes                 |
+| ☘ Mining Fortune      | 0          | 240            | X                      | Increases the chance for double drops while farming.                       | Farming                                                                               | Yes                 |
+| ⸕ Mining Speed        | 0          | 200            | X                      | Increases the chance for double drops while chopping wood.                 | Foraging                                                                              | Yes                 |
 
 
 
